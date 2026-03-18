@@ -1,0 +1,22 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    C$50 Finance: Account settings
+{% endblock %}
+
+{% block main %}
+    <label name="conf">{{ conf }}</label>
+    <form action="/account" method="POST">
+        <label for="conf">Change your pa$$word</label>
+        <div class="mb-3">
+            <input class="form-control mx-auto w-auto" name="old" placeholder="Enter your current password" type="password" required>
+        </div>
+        <div class="mb-3">
+            <input class="form-control mx-auto w-auto" name="new" placeholder="Enter your new password" type="password" required>
+        </div>
+        <div class="mb-3">
+            <input class="form-control mx-auto w-auto" name="confirm" placeholder="Confirm your password" type="password" required>
+        </div>
+        <button class="btn btn-primary" type="submit">change</button>
+    </form>
+{% endblock %}
